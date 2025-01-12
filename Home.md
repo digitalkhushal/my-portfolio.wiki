@@ -1,0 +1,2 @@
+Welcome to my portfolio wiki!
+I am a Digital Marketer and web developer. I have over 4 years of experience in the Digital Marketing field, and right now, I am learning Web development and Data Science with Python language.
